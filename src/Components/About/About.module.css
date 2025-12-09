@@ -1,0 +1,10 @@
+.aboutSection {
+    background-color: #1abc9c;
+    color: white;
+}
+
+.heading {
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}

@@ -1,0 +1,4 @@
+.navbar-nav .nav-link.active, .navbar-nav .nav-link.show{
+    background-color: #1abc9c;
+    border-radius: 10px;
+}

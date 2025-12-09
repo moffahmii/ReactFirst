@@ -1,0 +1,24 @@
+.line {
+    height: 3px;
+    width: 80px;
+}
+
+.icon {
+    font-size: 1rem;
+}
+
+.whiteDivider .line {
+    background-color: white;
+}
+
+.whiteDivider .icon {
+    color: white;
+}
+
+.darkDivider .line {
+    background-color: #2c3e50;
+}
+
+.darkDivider .icon {
+    color: #2c3e50;
+}

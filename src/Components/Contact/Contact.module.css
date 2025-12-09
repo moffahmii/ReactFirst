@@ -1,0 +1,55 @@
+.heading {
+    color: #2c3e50;
+    font-weight: 700;
+    font-size: 2.5rem;
+}
+.inputField {
+    border: none !important;
+    border-bottom: 1px solid #e0e0e0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    padding: 10px 0;
+    background-color: transparent;
+    margin-top: 15px;
+    color: #444;
+    outline: none;
+    height: auto;
+}
+
+.label {
+    position: absolute;
+    top: 10px;
+    left: 0;
+    color: #999;
+    font-size: 1rem;
+    pointer-events: none;
+    transition: all 0.3s ease;
+}
+
+.inputField:focus~.label,
+.inputField:not(:placeholder-shown)~.label {
+    top: -20px;
+    color: #1abc9c;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.inputField:focus {
+    border-bottom-color: #1abc9c !important;
+}
+
+.btnSend {
+    background-color: #1abc9c !important;  
+    border: 1px solid #1abc9c !important;
+    color: white !important;
+    padding: 10px 25px;
+    margin-top: 20px;
+    border-radius: 5px;
+    transition: all 0.3s ease-in-out;
+}
+
+.btnSend:hover {
+    background-color: #16a085 !important;
+    border-color: #16a085 !important;
+    color: white !important;
+}
